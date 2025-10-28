@@ -1,5 +1,5 @@
 'use client';
-import { useFormState } from 'react-dom';
+import { useActionState } from 'react';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import { Lightbulb, CheckCircle, XCircle } from 'lucide-react';
@@ -13,7 +13,7 @@ const initialState = {
 };
 
 export function RecommendationCard() {
-  const [state, formAction] = useFormState(getRecommendationAction, initialState);
+  const [state, formAction] = useActionState(getRecommendationAction, initialState);
 
   return (
     <Card className="lg:col-span-2">
