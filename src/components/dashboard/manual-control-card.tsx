@@ -36,6 +36,8 @@ export function ManualControlCard() {
           onClick={handleWaterNow}
           disabled={!systemEnabled || isWatering}
           size="lg"
+          variant="secondary"
+          className="bg-primary/90 hover:bg-primary text-primary-foreground"
         >
           <Droplet className="mr-2 h-5 w-5" />
           {isWatering ? 'Watering...' : 'Water Now'}

@@ -16,7 +16,7 @@ const chartData = [
 const chartConfig = {
   moisture: {
     label: "Moisture",
-    color: "hsl(var(--accent))",
+    color: "hsl(var(--chart-1))",
   },
 }
 
